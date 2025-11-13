@@ -74,6 +74,42 @@ activities = {
         "schedule": "Fridays, 3:30 PM - 5:00 PM",
         "max_participants": 20,
         "participants": ["anna@mergington.edu", "david@mergington.edu"]
+    },
+    "Soccer Team": {
+        "description": "Join the soccer team for competitive matches and training",
+        "schedule": "Tuesdays and Thursdays, 4:00 PM - 5:30 PM",
+        "max_participants": 22,
+        "participants": ["jake@mergington.edu"]
+    },
+    "Volleyball Club": {
+        "description": "Learn volleyball techniques and compete in friendly tournaments",
+        "schedule": "Mondays and Fridays, 3:30 PM - 5:00 PM",
+        "max_participants": 14,
+        "participants": ["natalie@mergington.edu", "marcus@mergington.edu"]
+    },
+    "Music Band": {
+        "description": "Play musical instruments and perform in school concerts",
+        "schedule": "Wednesdays and Fridays, 3:30 PM - 4:30 PM",
+        "max_participants": 30,
+        "participants": ["ethan@mergington.edu", "lucy@mergington.edu"]
+    },
+    "Photography Club": {
+        "description": "Learn photography techniques and develop visual storytelling skills",
+        "schedule": "Saturdays, 1:00 PM - 3:00 PM",
+        "max_participants": 15,
+        "participants": ["mia@mergington.edu"]
+    },
+    "Robotics Club": {
+        "description": "Build and program robots for engineering challenges and competitions",
+        "schedule": "Mondays and Thursdays, 3:30 PM - 5:00 PM",
+        "max_participants": 18,
+        "participants": ["kevin@mergington.edu", "hannah@mergington.edu"]
+    },
+    "Model United Nations": {
+        "description": "Develop diplomacy skills and engage in international affairs simulations",
+        "schedule": "Tuesdays, 3:30 PM - 5:00 PM",
+        "max_participants": 20,
+        "participants": ["victoria@mergington.edu"]
     }
 }
 
